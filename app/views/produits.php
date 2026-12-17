@@ -53,7 +53,8 @@
 
             <?php foreach ($produits as $produit): ?>
 
-                <a href="#" style="display:flex;flex-direction:column;gap:12px">
+                <a href="/produit/<?= $produit['id'] ?>"
+                   style="display:flex;flex-direction:column;gap:12px;color:inherit;text-decoration:none">
 
                     <!-- Image -->
                     <img
@@ -66,10 +67,7 @@
                     <span style="display:flex;justify-content:space-between;gap:12px;align-items:baseline">
 
                         <span style="font-family:'Fraunces',Georgia,serif;font-size:24px">
-                            <a href="/produit/<?= $produit['id'] ?>"
-                               style="color:inherit;text-decoration:none;">
-                                <?= htmlspecialchars($produit['nom']) ?>
-                            </a>
+                            <?= htmlspecialchars($produit['nom']) ?>
                         </span>
 
                         <span style="font-weight:700;white-space:nowrap">
