@@ -33,3 +33,6 @@ a:hover {
     color: var(--accent);
 }
 
+.vignettes > a:nth-child(even) {
+    margin-top: 56px;
+}

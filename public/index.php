@@ -17,11 +17,28 @@ require_once __DIR__ . '/../app/models/produit.php';
 // Fonction pour afficher une page
 function page($vue, $titre, $donnees = [])
 {
+    // Récupérer toutes les catégories
+    $categories = liste_categories();
+
+    // Ajouter les catégories aux données de la page
+    $donnees['categories'] = $categories;
+
     Flight::render('partials/header', $donnees, 'header');
-    Flight::render('partials/footer', [], 'footer');
+    Flight::render('partials/footer', $donnees, 'footer');
     Flight::render($vue, $donnees, 'contenu');
+
     Flight::render('layout', ['titre' => $titre]);
 }
+
+Flight::route('/categorie/@id', function ($id) {
+
+    $produits = liste_produits_par_categorie($id);
+
+    page('produits', 'Produits de la catégorie', [
+        'produits' => $produits
+    ]);
+
+});
 
 // Page d'accueil
 Flight::route('/', function () {

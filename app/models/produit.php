@@ -33,6 +33,13 @@ function produits_similaires($categorie_id, $id) {
 
     $stmt = $db->prepare($sql);
     $stmt->execute([$categorie_id, $id]);
+}
+function liste_produits_par_categorie($id)
+{
+    $sql = "SELECT * FROM produit WHERE categorie_id = ?";
+
+    $stmt = Flight::db()->prepare($sql);
+    $stmt->execute([$id]);
 
     return $stmt->fetchAll();
 }

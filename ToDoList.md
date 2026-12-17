@@ -5,9 +5,9 @@
 > **Livrable :** projet fonctionnel, base SQLite, script SQL, dépôt Git
 > et `JOURNAL-DE-TRAVAIL-partie1.md`.
 
-## 0. Préparer le projet et le template
+## 0. Préparer le projet et le template  XX 4705
 
-### Installation et structure
+### Installation et structure  X 4705
 
 -   [ ] Créer le dossier du projet `ecommerce/`.
 -   [ ] Initialiser Composer et installer FlightPHP
@@ -24,7 +24,7 @@
 -   [ ] Créer une première route `/` et démarrer FlightPHP.
 -   [ ] Lancer le serveur et vérifier que le site s'ouvre.
 
-### Découper le template
+### Découper le template  X 4705
 
 -   [ ] Créer `app/views/layout.php`.
 -   [ ] Créer `app/views/partials/header.php`.

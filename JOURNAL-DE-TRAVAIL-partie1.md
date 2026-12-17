@@ -34,9 +34,9 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | | | | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base |E2 | |fini | |
-| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil |E2 | |fini | |
+| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | E1 |ChatGPT(creation de .htaccess) | `terminé` | 1c1e5b3 |
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base |E1,E2 | |`terminé` | 0d8b5ca |
+| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil |E2 | |`terminé` | ed14d55|
 | 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | | |
 
 ---
@@ -48,7 +48,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 17/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu et vignettes de l'accueil en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php`, `app/views/home.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+| 17/12/2026 | 9:50 | 10:30 | ANDRIANKIRIJA Zo Noariantsoa| 0 | instalaltion de FlightPHP, extraction des css, copie des images et creation de .htaccess | `index.php`, `assets/style.css`, `app/views/home.php`,`app/views/partials/header.php`, `app/views/partials/header.php`| 1c1e5b3 | OK|
 | | | | | | | | | |
 | | | | | | | | | |
 
@@ -62,23 +62,26 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 10:00
+- **Auteur :** ANDRIANKIRIJA Zo Noariantsoa
+- **Outil et modèle :**ChatGPT
+- **Étape concernée :** etape 0
+- **Objectif visé :** htaccess
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+comment faire le htaccess
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> ... creer le fichier .htaccess, copier ce code a l'interieur:  RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
 
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+**Utilisation de la réponse :** `utilisée telle quelle`
 
 - **Modifications faites par l'étudiant et raison :**
 - **Vérification :** comment la réponse a été testée (exécution, comparaison avec la page correspondante de `template/version-A` dans le navigateur, lecture du code)
