@@ -35,8 +35,8 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` | | | | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base | | | | |
-| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | | | | |
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base |E2 | |fini | |
+| 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil |E2 | |fini | |
 | 3 | Fiche produit dynamique (prix, quantité et total), produits similaires | | | | |
 
 ---

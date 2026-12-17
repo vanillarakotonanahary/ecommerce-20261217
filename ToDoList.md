@@ -44,17 +44,17 @@
 
 ### Base de données
 
--   [ ] Créer le fichier `sql/schema.sql`.
--   [ ] Créer la table `categorie` avec `id`, `nom`, `description` et
+-   [ok ] Créer le fichier `sql/schema.sql`.
+-   [ok ] Créer la table `categorie` avec `id`, `nom`, `description` et
     `image`.
--   [ ] Insérer les catégories de départ : Femmes, Hommes et Enfants.
--   [ ] Créer la base `data/shop.db` à partir du script SQL.
--   [ ] Vérifier les données avec SQLite.
+-   [ok ] Insérer les catégories de départ : Femmes, Hommes et Enfants.
+-   [ok ] Créer la base `data/shop.db` à partir du script SQL.
+-   [ok ] Vérifier les données avec SQLite.
 
 ### Model et affichage
 
--   [ ] Créer `app/models/categorie.php`.
--   [ ] Écrire `liste_categories()` pour récupérer toutes les
+-   [ok ] Créer `app/models/categorie.php`.
+-   [ok ] Écrire `liste_categories()` pour récupérer toutes les
     catégories.
 -   [ ] Faire en sorte que la fonction `page()` transmette les
     catégories aux pages communes.
@@ -70,17 +70,17 @@
 
 ### Base de données
 
--   [ ] Ajouter la table `produit` dans `sql/schema.sql`.
--   [ ] Définir les colonnes : `id`, `nom`, `prix`, `description`,
+-   [ok] Ajouter la table `produit` dans `sql/schema.sql`.
+-   [ok] Définir les colonnes : `id`, `nom`, `prix`, `description`,
     `photo` et `categorie_id`.
--   [ ] Définir `categorie_id` comme clé étrangère vers `categorie(id)`.
--   [ ] Insérer les 9 produits fournis dans le sujet.
--   [ ] Vérifier les produits et leurs catégories dans SQLite.
+-   [ok] Définir `categorie_id` comme clé étrangère vers `categorie(id)`.
+-   [ok] Insérer les 9 produits fournis dans le sujet.
+-   [ok] Vérifier les produits et leurs catégories dans SQLite.
 
 ### Model
 
--   [ ] Créer `app/models/produit.php`.
--   [ ] Écrire `tous_les_produits()` pour récupérer tous les produits.
+-   [ok] Créer `app/models/produit.php`.
+-   [ok] Écrire `tous_les_produits()` pour récupérer tous les produits.
 -   [ ] Écrire `produits_par_categorie($idCategorie)`.
 -   [ ] Écrire `derniers_produits($idCategorie, $limite)`.
 -   [ ] Utiliser des requêtes préparées (`prepare()` et `execute()`)
