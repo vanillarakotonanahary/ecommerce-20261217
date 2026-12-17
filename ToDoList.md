@@ -88,10 +88,10 @@
 
 ### Page de liste des produits
 
--   [ ] Créer la vue `app/views/produits.php` à partir de
+-   [ok] Créer la vue `app/views/produits.php` à partir de
     `products.html`.
--   [ ] Créer la route `/produits`.
--   [ ] Créer la route `/categorie/@id` avec un identifiant numérique.
+-   [ok] Créer la route `/produits`.
+-   [] Créer la route `/categorie/@id` avec un identifiant numérique.
 -   [ ] Afficher le fil d'Ariane et le titre de la page.
 -   [ ] Générer les onglets de catégories depuis la base.
 -   [ ] Mettre en évidence la catégorie active.

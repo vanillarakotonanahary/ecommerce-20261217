@@ -52,4 +52,24 @@ Flight::route('/test-produits', function () {
     echo '</pre>';
 });
 
+Flight::route('/produit/@id', function ($id) {
+
+    $produit = trouver_produit($id);
+
+    if (!$produit) {
+        Flight::notFound();
+        return;
+    }
+
+    $similaires = produits_similaires(
+        $produit['categorie_id'],
+        $produit['id']
+    );
+
+    page('details', 'Détail du produit', [
+        'produit' => $produit,
+        'similaires' => $similaires
+    ]);
+
+});
 Flight::start();

@@ -1,5 +1,3 @@
-<!-- PAGE PRODUITS -->
-
 <section style="max-width:1280px;margin:0 auto;padding:40px 40px 24px">
 
     <!-- Fil d'Ariane -->
@@ -68,7 +66,10 @@
                     <span style="display:flex;justify-content:space-between;gap:12px;align-items:baseline">
 
                         <span style="font-family:'Fraunces',Georgia,serif;font-size:24px">
-                            <?= htmlspecialchars($produit['nom']) ?>
+                            <a href="/produit/<?= $produit['id'] ?>"
+                               style="color:inherit;text-decoration:none;">
+                                <?= htmlspecialchars($produit['nom']) ?>
+                            </a>
                         </span>
 
                         <span style="font-weight:700;white-space:nowrap">
